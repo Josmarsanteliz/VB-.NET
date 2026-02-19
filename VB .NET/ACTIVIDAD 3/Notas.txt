@@ -1,0 +1,35 @@
+Variables
+TOTAL, Tipo de cliente, primera compra
+
+
+
+SALIDA
+descuento, precio final
+
+----------------------------PSEUDO CODIGO-----------------------------
+INICIO
+MOSTRAR "TOTAL DE COMPRA""
+LEER TOTAL
+
+MOSTRAR ""TIPO DE CLIENTE""
+LEER TipoDeCliente
+
+MOSTRAR "ES SU PRIMERA COMPRA?"
+LEER PrimeraCompra
+
+
+	SI TOTAL > $1000 AND TipoDeCliente = 'VIP' ENTONCES
+	APLICAR DESCUENTO 20%
+
+
+	SINO SI TOTAL >= 500 AND TOTAL <= 500 && TipoDeCliente = 'REGULAR' ENTONCES
+	descuento 15%
+
+	SINO SI total >= 300 AND PrimeraCompra  ENTONCES
+	descuento 10%
+
+	SINO 
+	ningun descuento 
+
+	FIN SI
+FIN
